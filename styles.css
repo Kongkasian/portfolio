@@ -127,7 +127,7 @@ body {
     position: relative;
     margin-top: 80px;
     padding: 0;
-    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080"><defs><linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%23667eea;stop-opacity:1" /><stop offset="100%" style="stop-color:%23764ba2;stop-opacity:1" /></linearGradient></defs><rect width="1920" height="1080" fill="url(%23grad)"/><circle cx="300" cy="300" r="150" fill="white" opacity="0.1"/><circle cx="1600" cy="800" r="200" fill="white" opacity="0.1"/><rect x="1200" y="200" width="300" height="300" rx="20" fill="white" opacity="0.05"/></svg>');
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080"><defs><linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%23667eea;stop-opacity:1" /><stop offset="100%" style="stop-color:%23764ba2;stop-opacity:1" /></linearGradient><pattern id="codePattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="none"/><path d="M0 20 L40 20" stroke="rgba(255,255,255,0.03)" stroke-width="1"/><path d="M20 0 L20 40" stroke="rgba(255,255,255,0.03)" stroke-width="1"/></pattern></defs><rect width="1920" height="1080" fill="url(%23grad)"/><rect width="1920" height="1080" fill="url(%23codePattern)"/><g opacity="0.15"><rect x="200" y="150" width="500" height="350" rx="8" fill="rgba(0,0,0,0.3)" stroke="rgba(255,255,255,0.2)"/><text x="220" y="180" fill="white" font-family="monospace" font-size="14"><tspan x="220" y="200">&lt;html&gt;</tspan><tspan x="240" y="225">&lt;head&gt;</tspan><tspan x="260" y="250">&lt;title&gt;Portfolio&lt;/title&gt;</tspan><tspan x="240" y="275">&lt;/head&gt;</tspan><tspan x="240" y="300">&lt;body&gt;</tspan><tspan x="260" y="325">&lt;h1&gt;Hello World&lt;/h1&gt;</tspan><tspan x="240" y="350">&lt;/body&gt;</tspan><tspan x="220" y="375">&lt;/html&gt;</tspan></text><circle cx="680" cy="175" r="5" fill="rgba(255,100,100,0.8)"/><circle cx="700" cy="175" r="5" fill="rgba(255,200,100,0.8)"/><circle cx="720" cy="175" r="5" fill="rgba(100,255,100,0.8)"/></g><g opacity="0.12"><rect x="1200" y="250" width="450" height="280" rx="8" fill="rgba(0,0,0,0.3)" stroke="rgba(255,255,255,0.2)"/><text x="1220" y="280" fill="rgba(100,255,100,0.9)" font-family="monospace" font-size="13"><tspan x="1220" y="300">$ npm install</tspan><tspan x="1220" y="325">$ npm run dev</tspan><tspan x="1220" y="350"><tspan fill="rgba(255,255,255,0.9)">✓</tspan> Server running...</tspan><tspan x="1220" y="375"><tspan fill="rgba(100,200,255,0.9)">→</tspan> http://localhost:3000</tspan><tspan x="1220" y="400"><tspan fill="rgba(255,255,255,0.7)">●</tspan> Ready in 1.2s</tspan></text></g><g opacity="0.1"><rect x="300" y="600" width="600" height="400" rx="12" fill="rgba(0,0,0,0.25)" stroke="rgba(255,255,255,0.15)"/><rect x="320" y="620" width="560" height="30" rx="4" fill="rgba(255,255,255,0.1)"/><circle cx="340" cy="635" r="6" fill="rgba(255,100,100,0.6)"/><circle cx="360" cy="635" r="6" fill="rgba(255,200,100,0.6)"/><circle cx="380" cy="635" r="6" fill="rgba(100,255,100,0.6)"/><text x="400" y="640" fill="rgba(255,255,255,0.6)" font-family="sans-serif" font-size="12">localhost:3000/portfolio</text><rect x="320" y="670" width="560" height="300" rx="4" fill="rgba(20,20,30,0.4)"/><text x="340" y="700" fill="rgba(100,200,255,0.8)" font-family="monospace" font-size="11"><tspan x="340" y="720">.container {</tspan><tspan x="360" y="740">display: flex;</tspan><tspan x="360" y="760">flex-direction: column;</tspan><tspan x="360" y="780">justify-content: center;</tspan><tspan x="340" y="800">}</tspan></text></g><g opacity="0.08"><circle cx="1500" cy="700" r="120" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="2" stroke-dasharray="10,5"/><path d="M1380 700 L1420 700 M1480 700 L1520 700 M1580 700 L1620 700 M1500 580 L1500 620 M1500 780 L1500 820" stroke="rgba(255,255,255,0.15)" stroke-width="2"/></g></svg>');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -233,6 +233,10 @@ body {
     background-color: var(--bg-light);
 }
 
+.projects .section-title {
+    color: #000000;
+}
+
 .section-title {
     font-size: 2.5rem;
     font-weight: 700;
@@ -273,22 +277,22 @@ body {
     width: 100%;
     height: 250px;
     overflow: hidden;
-    background: var(--gradient);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
 }
 
-.image-placeholder-small {
-    width: 100%;
-    height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--gradient);
+.project-image-1 {
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250"><defs><linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%234299e1;stop-opacity:1" /><stop offset="100%" style="stop-color:%23667eea;stop-opacity:1" /></linearGradient></defs><rect width="400" height="250" fill="url(%23grad1)"/><rect x="30" y="30" width="340" height="190" rx="8" fill="rgba(0,0,0,0.2)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/><text x="50" y="60" fill="rgba(255,255,255,0.9)" font-family="monospace" font-size="12" font-weight="bold">index.html</text><line x1="50" y1="70" x2="350" y2="70" stroke="rgba(255,255,255,0.2)" stroke-width="1"/><text x="70" y="95" fill="rgba(255,255,255,0.8)" font-family="monospace" font-size="11"><tspan x="70" y="95">&lt;!DOCTYPE html&gt;</tspan><tspan x="70" y="115">&lt;html lang="ko"&gt;</tspan><tspan x="90" y="135">&lt;head&gt;</tspan><tspan x="110" y="155">&lt;title&gt;My Project&lt;/title&gt;</tspan><tspan x="90" y="175">&lt;/head&gt;</tspan><tspan x="90" y="195">&lt;body&gt;</tspan><tspan x="110" y="215">&lt;h1&gt;Hello World&lt;/h1&gt;</tspan></text><circle cx="260" cy="58" r="5" fill="rgba(255,100,100,0.8)"/><circle cx="280" cy="58" r="5" fill="rgba(255,200,100,0.8)"/><circle cx="300" cy="58" r="5" fill="rgba(100,255,100,0.8)"/></svg>');
 }
 
-.placeholder-content {
-    color: white;
-    font-size: 1.5rem;
-    font-weight: 600;
+.project-image-2 {
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250"><defs><linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%2361dafb;stop-opacity:1" /><stop offset="100%" style="stop-color:%234299e1;stop-opacity:1" /></linearGradient></defs><rect width="400" height="250" fill="url(%23grad2)"/><rect x="40" y="40" width="320" height="170" rx="6" fill="rgba(0,0,0,0.25)" stroke="rgba(255,255,255,0.3)"/><circle cx="60" cy="65" r="8" fill="rgba(97,218,251,0.9)"/><circle cx="85" cy="65" r="8" fill="rgba(97,218,251,0.7)"/><circle cx="110" cy="65" r="8" fill="rgba(97,218,251,0.5)"/><text x="130" y="70" fill="rgba(255,255,255,0.9)" font-family="monospace" font-size="11">React App</text><line x1="40" y1="85" x2="360" y2="85" stroke="rgba(255,255,255,0.2)" stroke-width="1"/><text x="60" y="110" fill="rgba(255,255,255,0.85)" font-family="monospace" font-size="10"><tspan x="60" y="110">import React from %27react%27;</tspan><tspan x="60" y="130">function App() {</tspan><tspan x="80" y="150">return (</tspan><tspan x="100" y="170">&lt;div className="app"&gt;</tspan><tspan x="120" y="190">&lt;h1&gt;Welcome&lt;/h1&gt;</tspan></text><rect x="50" y="50" width="50" height="15" rx="2" fill="rgba(40,177,101,0.6)"/><text x="55" y="60" fill="white" font-family="monospace" font-size="8">Node.js</text></svg>');
+}
+
+.project-image-3 {
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250"><defs><linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%2341b883;stop-opacity:1" /><stop offset="100%" style="stop-color:%23354a5e;stop-opacity:1" /></linearGradient></defs><rect width="400" height="250" fill="url(%23grad3)"/><rect x="50" y="35" width="300" height="180" rx="12" fill="rgba(0,0,0,0.3)" stroke="rgba(255,255,255,0.25)" stroke-width="2"/><rect x="60" y="45" width="280" height="25" rx="4" fill="rgba(65,184,131,0.4)"/><circle cx="75" cy="57" r="4" fill="rgba(255,100,100,0.8)"/><circle cx="90" cy="57" r="4" fill="rgba(255,200,100,0.8)"/><circle cx="105" cy="57" r="4" fill="rgba(100,255,100,0.8)"/><text x="120" y="61" fill="rgba(255,255,255,0.9)" font-family="sans-serif" font-size="10">vue-app.dev</text><rect x="60" y="80" width="280" height="120" rx="4" fill="rgba(20,25,35,0.5)"/><text x="80" y="105" fill="rgba(65,184,131,0.9)" font-family="monospace" font-size="10"><tspan x="80" y="105">&lt;template&gt;</tspan><tspan x="100" y="125">&lt;div class="container"&gt;</tspan><tspan x="120" y="145">&lt;h1&gt;{{ title }}&lt;/h1&gt;</tspan><tspan x="120" y="165">&lt;button @click="handleClick"&gt;</tspan><tspan x="140" y="185">Click me</tspan></text><circle cx="200" cy="180" r="35" fill="none" stroke="rgba(255,152,0,0.6)" stroke-width="3" stroke-dasharray="8,4"/><circle cx="200" cy="180" r="25" fill="rgba(255,152,0,0.2)"/><text x="188" y="186" fill="rgba(255,152,0,0.9)" font-family="monospace" font-size="14" font-weight="bold">F</text></svg>');
 }
 
 .project-content {
@@ -343,7 +347,15 @@ body {
 /* Contact 섹션 */
 .contact {
     padding: 100px 20px;
-    background-color: var(--bg-color);
+    background-color: #1a202c;
+}
+
+.contact .section-title {
+    color: white;
+}
+
+.contact .section-subtitle {
+    color: rgba(255, 255, 255, 0.8);
 }
 
 .contact-container {
@@ -357,7 +369,7 @@ body {
 .contact-info h3 {
     font-size: 1.8rem;
     margin-bottom: 2rem;
-    color: var(--text-color);
+    color: white;
 }
 
 .info-item {
@@ -375,11 +387,11 @@ body {
 .info-item h4 {
     font-size: 1.1rem;
     margin-bottom: 0.5rem;
-    color: var(--text-color);
+    color: white;
 }
 
 .info-item p {
-    color: var(--text-light);
+    color: rgba(255, 255, 255, 0.8);
 }
 
 .contact-form {
@@ -394,28 +406,33 @@ body {
     gap: 0.5rem;
 }
 
-.form-group label {
+.contact .form-group label {
     font-weight: 600;
-    color: var(--text-color);
+    color: white;
 }
 
-.form-group input,
-.form-group textarea {
+.contact .form-group input,
+.contact .form-group textarea {
     padding: 12px 16px;
-    border: 2px solid var(--border-color);
+    border: 2px solid rgba(255, 255, 255, 0.2);
     border-radius: 10px;
     font-family: inherit;
     font-size: 1rem;
     transition: all 0.3s ease;
-    background-color: var(--bg-color);
-    color: var(--text-color);
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
 }
 
-.form-group input:focus,
-.form-group textarea:focus {
+.contact .form-group input::placeholder,
+.contact .form-group textarea::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.contact .form-group input:focus,
+.contact .form-group textarea:focus {
     outline: none;
     border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.3);
 }
 
 .form-group textarea {
